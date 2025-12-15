@@ -27,4 +27,4 @@ Python | Pandas | SQL (MySQL) | Power BI | DAX | ETL | Data Validation | Data An
 
 This project helped me understand how clean data pipelines and analytical thinking are essential before building machine learning models.
 
-![image alt](https://github.com/priyankapawshe/Chocolate-Sales-Analysis-Dashboard-in-Power-BI-/blob/main/Screenshot%202025-12-02%20192054.png)
+![image alt](https://github.com/priyankapawshe/WEATHER-ANALYTICS-DASHBOARD/blob/main/Screenshot%202025-12-15%20192224.png)
